@@ -1,0 +1,27 @@
+Column,Outliers,Lower Limit,Upper Limit
+Age,0,10.5,62.5
+DailyRate,0,-573.0,2195.0
+DistanceFromHome,0,-16.0,32.0
+Education,0,-1.0,7.0
+EmployeeCount,0,1.0,1.0
+EmployeeNumber,0,-1105.5,3152.5
+EnvironmentSatisfaction,0,-1.0,7.0
+HourlyRate,0,-5.625,137.375
+JobInvolvement,0,0.5,4.5
+JobLevel,0,-2.0,6.0
+JobSatisfaction,0,-1.0,7.0
+MonthlyIncome,114,-5291.0,16581.0
+MonthlyRate,0,-10574.75,39083.25
+NumCompaniesWorked,52,-3.5,8.5
+PercentSalaryHike,0,3.0,27.0
+PerformanceRating,226,3.0,3.0
+RelationshipSatisfaction,0,-1.0,7.0
+StandardHours,0,80.0,80.0
+StockOptionLevel,85,-1.5,2.5
+TotalWorkingYears,63,-7.5,28.5
+TrainingTimesLastYear,238,0.5,4.5
+WorkLifeBalance,0,0.5,4.5
+YearsAtCompany,104,-6.0,18.0
+YearsInCurrentRole,21,-5.5,14.5
+YearsSinceLastPromotion,107,-4.5,7.5
+YearsWithCurrManager,14,-5.5,14.5
